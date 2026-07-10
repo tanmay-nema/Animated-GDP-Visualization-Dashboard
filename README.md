@@ -1,14 +1,14 @@
-🎯 Project Overview:
+🎯 ## Project Overview:
 This project reads GDP data from an Excel file and animates a bar chart to show how the GDP of 7 major countries has changed year by year.
 The animation makes it easy to see economic trends and compare countries' economic growth.
 
-📋 Requirements: 
+📋 ## Requirements: 
 Python 3.7+
 Pandas - Data manipulation and Excel reading
 Numpy - Numerical computations
 Matplotlib - Plotting and animation
 
-🔧 Installation:
+🔧 ## Installation:
 1. Clone or Download the Project: 
 git clone <repository-url>
 cd GDP-Visualizer
